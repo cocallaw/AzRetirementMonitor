@@ -493,3 +493,7 @@ Issue #68 ([BUG] Pester tests fail under Windows PowerShell 5.1):
 ## Run: 2026-11-30
 
 - Open issues: none readable (#60 filtered by integrity policy). No action (noop).
+
+## Run: 2026-12-01
+
+- Only open issue: #60 (aw no-op tracker, bot). No triage needed. Action: noop.
