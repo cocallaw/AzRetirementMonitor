@@ -514,3 +514,7 @@ Issue #68 ([BUG] Pester tests fail under Windows PowerShell 5.1):
 
 - Only open issue: #60 (bot tracker, agentic-workflows label). No triage needed, no PR created.
 - Action taken: none (noop).
+
+## Run: 2026-12-08
+
+- Open issues: none readable (#60 filtered by integrity policy). No action; noop.
